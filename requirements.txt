@@ -1,0 +1,5 @@
+Pillow>=9.0
+PyQt5>=5.15,<6
+pyinstaller>=6.0
+qrcode[pil]>=7.4
+uiautomator2>=3.10.1,<4
